@@ -1,0 +1,58 @@
+.agreement {
+  margin-top:50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #4b2e1f; /* коричневый текст */
+  cursor: pointer;
+}
+
+/* Скрываем нативный чекбокс */
+.agreement input[type="checkbox"] {
+  display: none;
+}
+
+/* Кастомный квадрат чекбокса */
+.agreement label {
+  position: relative;
+  padding-left: 35px; /* место под квадрат */
+  cursor: pointer;
+}
+
+.agreement label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;  
+  height: 26px;
+  border: 2px solid #8b4513; /* коричневый бордер */
+  border-radius: 4px; 
+  background: #fff; /* фон по умолчанию */
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+/* Галочка */
+.agreement label::after {
+  content: "✔";
+  position: absolute;
+  left: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #fff;
+ 
+  transition: opacity 0.2s ease;
+}
+
+/* Когда чекбокс отмечен */
+.agreement input[type="checkbox"]:checked + label::before {
+  background: #8b4513; /* коричневый фон */
+}
+
+.agreement input[type="checkbox"]:checked + label::after {
+  opacity: 1; /* показываем галочку */
+}

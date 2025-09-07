@@ -1,0 +1,79 @@
+.btn-container {
+  margin-top: 300px;
+  display: grid;
+  gap: 20px; /* расстояние между кнопками */
+  justify-content: center; /* по центру горизонтально */
+  align-items: center; /* по центру вертикально */
+}
+
+/* Общие стили для обеих кнопок */
+.btn-primary,
+.btn-secondary {
+  position: relative;
+  overflow: hidden;
+  width: 348px;
+  height: 54px;
+  border: 2px solid #5b331a7f;
+  display: inline-block;
+  padding: 12px 40px;
+  font-size: 20px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.25), -4px -4px 10px rgba(255,255,255,0.2);
+}
+
+/* Эффект наведения */
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.3), -6px -6px 12px rgba(255,255,255,0.25);
+}
+
+/* Блик */
+.btn-primary::before,
+.btn-secondary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-25deg);
+  transition: all 0.5s ease;
+}
+
+/* Анимация блика */
+.btn-primary:hover::before,
+.btn-secondary:hover::before {
+  left: 125%;
+}
+
+/* Цвета кнопок */
+.btn-primary {
+  background: linear-gradient(to bottom, #ffe4c6, #ffd085);
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.25), -4px -4px 10px rgba(255,255,255,0.2);
+}
+
+.btn-secondary {
+  background: linear-gradient(to bottom, #ffd2a2, #ffa10a);
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.25), -4px -4px 10px rgba(255,255,255,0.2);
+}
+
+.btn-primary,
+.btn-secondary {
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.btn-primary:active{
+  background: linear-gradient(to bottom, #c4ae95, #d2ab6e);
+}
+
+.btn-secondary:active{
+    background: linear-gradient(to bottom, #bf9d79, #c37b08);
+}

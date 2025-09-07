@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "M PLUS Rounded 1c", sans-serif ;
+  height: 100%; /* важно для контейнера на всю высоту */
+}
+
+.auth-page,
+.entry-page{
+  max-width:420px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #FCE4BE;
+  overflow: hidden;
+}
+
+.auth-page main {
+  flex: 1;
+  padding: 20px;
+}
+
+
+
+

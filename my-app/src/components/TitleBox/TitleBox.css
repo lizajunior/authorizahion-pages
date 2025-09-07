@@ -1,0 +1,22 @@
+.title-img-container{
+  width: 0 auto;
+  height: 170px;
+  overflow: hidden; /* чтобы не выходило за границы */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title{
+  position: absolute;
+  position: relative;
+  max-width: 180px;
+  height: 100%;
+}
+
+.title-img{
+  position: absolute;
+  top: 70px;
+  width: 220px;
+  object-fit: cover;
+}

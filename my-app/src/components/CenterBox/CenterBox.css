@@ -1,0 +1,45 @@
+.center-box{
+  width: 100%;
+  padding:0 32,15px;
+}
+
+.speech-bubble {
+    background: #fad199; /* цвет фона как на картинке */
+    color: #5C2C00; /* цвет текста */
+    font-size: 15px;
+    font-weight: 500;
+    padding: 15px 20px;
+    border-radius: 60px;
+    position: relative;
+    max-width: 170px;
+    text-align: center;
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    transform: rotate(-14deg);
+    margin-left:10px;
+}
+
+/* Хвостик */
+.speech-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -19px; /* смещение вниз */
+    right: 60px; /* смещение по горизонтали */
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-top-color: #fad199; /* тот же цвет, что у облачка */
+}
+
+.welcome-mascot{
+  position: relative;
+  width: 100%;
+  object-fit: cover;
+  
+}
+
+.welcome-mascot-img{
+  height: 290px;
+  position:absolute;
+  top:-30px;
+  right:50px;
+}
