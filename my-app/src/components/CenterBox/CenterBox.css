@@ -1,11 +1,12 @@
 .center-box{
   width: 100%;
   padding:0 32,15px;
-}
+} 
 
+/* 
 .speech-bubble {
-    background: #fad199; /* цвет фона как на картинке */
-    color: #5C2C00; /* цвет текста */
+    background: #fad199;
+    color: #5C2C00; 
     font-size: 15px;
     font-weight: 500;
     padding: 15px 20px;
@@ -18,17 +19,17 @@
     margin-left:10px;
 }
 
-/* Хвостик */
+
 .speech-bubble::after {
     content: "";
     position: absolute;
-    bottom: -19px; /* смещение вниз */
-    right: 60px; /* смещение по горизонтали */
+    bottom: -19px;
+    right: 60px; 
     width: 0;
     height: 0;
     border: 10px solid transparent;
-    border-top-color: #fad199; /* тот же цвет, что у облачка */
-}
+    border-top-color: #fad199; 
+} 
 
 .welcome-mascot{
   position: relative;
@@ -42,4 +43,5 @@
   position:absolute;
   top:-30px;
   right:50px;
-}
+} */
+

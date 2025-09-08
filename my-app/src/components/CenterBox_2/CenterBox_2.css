@@ -1,0 +1,49 @@
+.welcome-mascot{
+  position: relative;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden; /*– всё, что выходит за границы, скрывается.*/
+  box-sizing: border-box;
+  height:320px;
+}
+
+.welcome-mascot-img{
+  height: 450px;
+  position:absolute;
+  top:-30px;
+  right:50px;
+  display: block;
+  transform: translateY(20px); /* сдвиг вниз */
+}
+
+.speech-bubble {
+    height: 50px;
+    width: 100px;
+    background: #E9BE83;
+    color: #5C2C00; 
+    font-size: 20px;
+    font-weight: 500;
+    padding: 15px 20px;
+    border-radius: 60px;
+    position: relative;
+    max-width: 170px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    text-align: center;
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    transform: rotate(-14deg);
+    margin-left:40px;
+}
+
+
+.speech-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -19px;
+    right: 40px; 
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-top-color: #E9BE83;
+} 

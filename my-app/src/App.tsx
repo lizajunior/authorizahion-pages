@@ -1,9 +1,9 @@
 import './App.css'
-import AuthPage from './Pages/AuthPage/AuthPage';
+import MainPage from './Pages/MainPage/MainPage';
 
 function App() {
   return (
-    <AuthPage/>
+    <MainPage/>
   );
 }
 

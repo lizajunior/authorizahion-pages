@@ -17,5 +17,6 @@
 
 .icon-btn:hover {
   transform: scale(1.2);
-  background: rgba(255,255,255,0.15);
+  color:#bd7737;
+  background: rgba(255, 184, 77, 0.15);
 }

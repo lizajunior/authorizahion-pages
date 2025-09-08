@@ -7,8 +7,8 @@ html, body {
   height: 100%; /* важно для контейнера на всю высоту */
 }
 
-.auth-page,
-.entry-page{
+/* .auth-page,
+.main-page{
   max-width:420px;
   display: flex;
   flex-direction: column;
@@ -17,6 +17,21 @@ html, body {
   padding: 2rem;
   text-align: center;
   background-color: #FCE4BE;
+  overflow: hidden;
+} */
+
+.main-page {
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-image: url('/assets/bg.jpg'); /* путь относительно public */
+  background-size: cover; /* картинка масштабируется, чтобы заполнить контейнер */
+  background-position: center; /* центрирование картинки */
+  background-repeat: no-repeat;
   overflow: hidden;
 }
 

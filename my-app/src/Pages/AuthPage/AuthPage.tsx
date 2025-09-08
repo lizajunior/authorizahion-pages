@@ -4,11 +4,9 @@ import CenterBox from '../../components/CenterBox/CenterBox';
 import Buttons from '../../components/Buttons/Buttons';
 import Agreement from '../../components/Agreement/Agreement';
 
-
-
 const AuthPage = () => {
   return (
-    <div className='auth-page'>
+    <div className="auth-page">
       <Header />
       <TitleBox />
       <CenterBox />
