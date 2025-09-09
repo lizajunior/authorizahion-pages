@@ -1,10 +1,10 @@
 import TitleImg from '../../assets/img/title.png';
 import './TitleBox.css';
 
-function TitleBox() {
+function TitleBox({ variant = 'main' }) {
   return (
-    <div className="title-img-container">
-      <img src={TitleImg} alt="Описание" className="title-img" />
+    <div className={`title-img-container ${variant}`}>
+      <img src={TitleImg} alt="Описание" className={`title-img ${variant}`} />
     </div>
   );
 }

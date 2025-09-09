@@ -1,22 +1,35 @@
-.title-img-container{
-  width: 0 auto;
+/* Общие стили */
+.title-img-container {
+  width: auto;
   height: 170px;
-  overflow: hidden; /* чтобы не выходило за границы */
+  overflow: hidden;
   display: flex;
-  justify-content: center;
   align-items: center;
 }
 
-.title{
+.title-img {
+  object-fit: cover;
   position: absolute;
-  position: relative;
-  max-width: 180px;
-  height: 100%;
 }
 
-.title-img{
-  position: absolute;
+/* Для главной */
+.title-img-container.main {
+  justify-content: center;
+}
+
+.title-img.main {
   top: 70px;
   width: 220px;
-  object-fit: cover;
 }
+
+/* Для логина */
+.title-img-container.login {
+  position: relative;
+}
+
+.title-img.login {
+  left: 15px;
+  width: 150px;
+}
+
+

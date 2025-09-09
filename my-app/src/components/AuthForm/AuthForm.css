@@ -1,7 +1,7 @@
-.form-wrapper{
+.form-wrapper {
   display: flex;
-  justify-content: center; /* по центру по горизонтали */
-  align-items: center;     /* по центру по вертикали */
+  justify-content: center;
+  align-items: center;
 }
 
 .login-form {
@@ -20,7 +20,7 @@
 }
 
 label {
-  padding-left:17px;
+  padding-left: 17px;
   text-align: start;
   font-size: 16px;
   font-weight: bold;
@@ -36,13 +36,13 @@ input {
   color: #3a1f1f;
 }
 
-.password-wrapper {
+.input-wrapper {
   position: relative;
   display: flex;
   align-items: center;
 }
 
-.password-wrapper input {
+.input-wrapper input {
   width: 100%;
   padding-right: 45px;
 }
@@ -88,4 +88,18 @@ input {
 
 .submit-btn:hover {
   transform: scale(1.05);
+}
+
+
+.extra-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.link {
+  color: #ff8c66;
+  text-decoration: underline;
+  cursor: pointer;
 }
